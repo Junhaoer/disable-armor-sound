@@ -96,7 +96,7 @@ jobs:
       - name: Create release package
         run: |
           VERSION="${{ steps.version.outputs.version }}"
-          zip -r "DisableArmorSound_${VERSION}.zip" pack.mcmeta pack.png assets/
+          zip -r "§6DisableArmorSound_${VERSION}.zip" pack.mcmeta pack.png assets/
           echo "Created DisableArmorSound_${VERSION}.zip"
       
       - name: Create GitHub Release
