@@ -1,9 +1,9 @@
 {
 	"pack": {
 		"description": "Disables armor equip sounds. §bBy Jun_haoer",
-		"pack_format": 88,
-		"supported_formats": [5, 88],
+		"pack_format": 104,
+		"supported_formats": [5, 104],
 		"min_format": 5,
-		"max_format": 88
+		"max_format": 104
 	}
 }
