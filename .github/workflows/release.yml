@@ -52,6 +52,7 @@ jobs:
             echo "Warning: Could not detect pack format from API, using fallback"
             # 简化的回退逻辑
             case "$VERSION" in
+              26.4*) PACK_FORMAT="104" ;;
               26.2*) PACK_FORMAT="88" ;;
               26.1*) PACK_FORMAT="84" ;;
               1.21.11*) PACK_FORMAT="75" ;;
